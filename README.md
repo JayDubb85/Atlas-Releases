@@ -9,25 +9,26 @@ source code.
 
 ## Download
 
-Current beta: **[Betav0.1.19_1.0.0.3663](https://github.com/JayDubb85/Atlas-Releases/releases/tag/Betav0.1.19_1.0.0.3663)**.
+Current beta: **[Betav0.1.20_1.0.0.3732](https://github.com/JayDubb85/Atlas-Releases/releases/tag/Betav0.1.20_1.0.0.3732)**.
 
-**[Download Online Setup](https://github.com/JayDubb85/Atlas-Releases/releases/download/Betav0.1.19_1.0.0.3663/CrimsonAtlas-Betav0.1.19_1.0.0.3663-Online-Setup.exe)**
+**[Download Online Setup](https://github.com/JayDubb85/Atlas-Releases/releases/download/Betav0.1.20_1.0.0.3732/CrimsonAtlas-Betav0.1.20_1.0.0.3732-Online-Setup.exe)**
 
 Setup downloads and verifies its content automatically. No GitHub login or manual
 ZIP extraction is needed. Install over the previous beta; notes are preserved.
 Restart the game once if an older native connector remains loaded.
 
-This release adds the dedicated Abyss map, native artwork, guides and supported
-progress, plus owned ship/wagon and current-character mount/pet markers using
-native light-blue icons. Companion positions refresh alongside the player.
-Golden-trail recovery now handles arrival followed by a new destination.
-Existing inventory, pins, Looter, Unlimited Rest and update features remain.
+This release updates Atlas for Crimson Desert **1.0.0.3732**, including live
+readers, pins, Looter, Unlimited Rest, inventory transfers and native navigation.
+It retains the Abyss map, live companion markers and all previous Beta19 features.
 
-Development checks cover Looter, repeated Rest/off restriction, storage/equipment
-round trips and navigation lifecycle. Installed checks cover live readers, three
-pin create/delete cycles, native map/minimap rendering and the golden trail,
-plus Abyss light/dark UI. Abyss fog and full terrain/progress parity remain
-incomplete; Oongka was not live-tested in this release session.
+Development checks cover player/Journal/Inventory data, pin creation/removal,
+Looter, repeated Rest/off restriction, inventory actions across gameplay and
+map/Inventory/pause menus, equipment restoration, mount/wagon/ship storage,
+and native map/minimap/golden-trail arrival/new-destination/off cleanup.
+Called mounts and equipped pets update automatically. The quest-cleared storm
+correctly remains absent; active storm rendering was unavailable to retest.
+Character switching and distant vehicle movement were not separately exercised
+on3732. Existing Abyss fog/terrain-progress limitations remain.
 
 Beta18 and later download only Setup through the app; Setup downloads missing
 content packages. Earlier betas may pre-download content as well.
