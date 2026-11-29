@@ -9,25 +9,25 @@ source code.
 
 ## Download
 
-Current beta: **[Betav0.1.21_1.0.0.3840](https://github.com/JayDubb85/Atlas-Releases/releases/tag/Betav0.1.21_1.0.0.3840)**.
+Current beta: **[Betav0.1.22_1.0.0.3840](https://github.com/JayDubb85/Atlas-Releases/releases/tag/Betav0.1.22_1.0.0.3840)**.
 
-**[Download Online Setup](https://github.com/JayDubb85/Atlas-Releases/releases/download/Betav0.1.21_1.0.0.3840/CrimsonAtlas-Betav0.1.21_1.0.0.3840-Online-Setup.exe)**
+**[Download Online Setup](https://github.com/JayDubb85/Atlas-Releases/releases/download/Betav0.1.22_1.0.0.3840/CrimsonAtlas-Betav0.1.22_1.0.0.3840-Online-Setup.exe)**
 
 Setup downloads and verifies its content automatically. No GitHub login or manual
 ZIP extraction is needed. Install over the previous beta; notes are preserved.
 Restart the game once if an older native connector remains loaded.
 
-ATLAS supports Crimson Desert build **1.0.0.3840** in this beta. Development
-checks covered Pywel and Abyss live progress, pins, Looter, repeat Rest,
-world navigation, and transfers for Private Storage, mount, wagon, and ship.
-Both maps passed the isolated installation checks.
+Beta 0.1.22 fixes an Unsupported status that could appear after ATLAS loaded
+its installed connector on Crimson Desert build **1.0.0.3840**. Both maps
+passed the installed checks, and Live Sync stayed connected with the verified
+connector loaded.
 
 **Known issue.** Crimson Desert refused transfers into Wardrobe during live
 testing. After a refused equipment transfer, check carried Inventory for the
 item. Wardrobe deposits remain unverified on build 3840.
 
-[Beta 0.1.20 for build 3732](https://github.com/JayDubb85/Atlas-Releases/releases/tag/Betav0.1.20_1.0.0.3732)
-remains available as the rollback.
+[Beta 0.1.21 for build 3840](https://github.com/JayDubb85/Atlas-Releases/releases/tag/Betav0.1.21_1.0.0.3840)
+remains available as the rollback. It has the Live Sync issue fixed in this hotfix.
 
 Beta18 and later download only Setup through the app; Setup downloads missing
 content packages. Earlier betas may pre-download content as well.
