@@ -9,26 +9,25 @@ source code.
 
 ## Download
 
-Current beta: **[Betav0.1.20_1.0.0.3732](https://github.com/JayDubb85/Atlas-Releases/releases/tag/Betav0.1.20_1.0.0.3732)**.
+Current beta: **[Betav0.1.21_1.0.0.3840](https://github.com/JayDubb85/Atlas-Releases/releases/tag/Betav0.1.21_1.0.0.3840)**.
 
-**[Download Online Setup](https://github.com/JayDubb85/Atlas-Releases/releases/download/Betav0.1.20_1.0.0.3732/CrimsonAtlas-Betav0.1.20_1.0.0.3732-Online-Setup.exe)**
+**[Download Online Setup](https://github.com/JayDubb85/Atlas-Releases/releases/download/Betav0.1.21_1.0.0.3840/CrimsonAtlas-Betav0.1.21_1.0.0.3840-Online-Setup.exe)**
 
 Setup downloads and verifies its content automatically. No GitHub login or manual
 ZIP extraction is needed. Install over the previous beta; notes are preserved.
 Restart the game once if an older native connector remains loaded.
 
-This release updates Atlas for Crimson Desert **1.0.0.3732**, including live
-readers, pins, Looter, Unlimited Rest, inventory transfers and native navigation.
-It retains the Abyss map, live companion markers and all previous Beta19 features.
+ATLAS supports Crimson Desert build **1.0.0.3840** in this beta. Development
+checks covered Pywel and Abyss live progress, pins, Looter, repeat Rest,
+world navigation, and transfers for Private Storage, mount, wagon, and ship.
+Both maps passed the isolated installation checks.
 
-Development checks cover player/Journal/Inventory data, pin creation/removal,
-Looter, repeated Rest/off restriction, inventory actions across gameplay and
-map/Inventory/pause menus, equipment restoration, mount/wagon/ship storage,
-and native map/minimap/golden-trail arrival/new-destination/off cleanup.
-Called mounts and equipped pets update automatically. The quest-cleared storm
-correctly remains absent; active storm rendering was unavailable to retest.
-Character switching and distant vehicle movement were not separately exercised
-on3732. Existing Abyss fog/terrain-progress limitations remain.
+**Known issue.** Crimson Desert refused transfers into Wardrobe during live
+testing. After a refused equipment transfer, check carried Inventory for the
+item. Wardrobe deposits remain unverified on build 3840.
+
+[Beta 0.1.20 for build 3732](https://github.com/JayDubb85/Atlas-Releases/releases/tag/Betav0.1.20_1.0.0.3732)
+remains available as the rollback.
 
 Beta18 and later download only Setup through the app; Setup downloads missing
 content packages. Earlier betas may pre-download content as well.
