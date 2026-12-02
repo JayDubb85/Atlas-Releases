@@ -1,57 +1,29 @@
-# Crimson Desert Atlas
+# Crimson Atlas Windows beta — Betav0.1.23_1.0.0.3850
 
-Public release hub for the Atlas Windows companion for Crimson Desert.
+Windows x64 companion for Crimson Desert 1.0.0.3850. Python is not required.
 
-Atlas brings maps, quest and faction journals, an item catalog, and live game
-information into a local companion app. Personal notes and imported saves remain
-on your computer; this repository contains neither personal profiles nor private
-source code.
+## Install or update
 
-## Download
+In Atlas, choose **Updates → Check for updates**, download the update, then choose **Install update**. Close Crimson Desert and the old companion before installation. No uninstall is needed; your notes and preferences are preserved.
 
-Current beta: **[Betav0.1.22_1.0.0.3840](https://github.com/JayDubb85/Atlas-Releases/releases/tag/Betav0.1.22_1.0.0.3840)**.
+For a new installation, download [the online installer](https://github.com/JayDubb85/Atlas-Releases/releases/download/Betav0.1.23_1.0.0.3850/CrimsonAtlas-Betav0.1.23_1.0.0.3850-Online-Setup.exe). Setup downloads and verifies the required content automatically, reusing matching cached packages. The app's download progress covers the installer EXE only. For an offline installation, put that EXE and all matching content ZIPs from the release in the same folder; no manual extraction is needed.
 
-**[Download Online Setup](https://github.com/JayDubb85/Atlas-Releases/releases/download/Betav0.1.22_1.0.0.3840/CrimsonAtlas-Betav0.1.22_1.0.0.3840-Online-Setup.exe)**
+The desktop window should show **Betav0.1.23_1.0.0.3850** after upgrading. Keep only one Atlas instance controlling native game features. Development is a separate app on port 27320.
 
-Setup downloads and verifies its content automatically. No GitHub login or manual
-ZIP extraction is needed. Install over the previous beta; notes are preserved.
-Restart the game once if an older native connector remains loaded.
+## Included
 
-Beta 0.1.22 fixes an Unsupported status that could appear after ATLAS loaded
-its installed connector on Crimson Desert build **1.0.0.3840**. Both maps
-passed the installed checks, and Live Sync stayed connected with the verified
-connector loaded.
+- Current development application, Pywel and Abyss maps, Inventory, Equipment, Journal and Skills.
+- Live player/companion locations, progress, gameplay pins, and inventory transfers.
+- Opt-in Looter, Unlimited Rest, road navigation on both game maps and golden-trail guidance.
+- Desktop diagnostic export and update controls.
+- Rebuilt 3850 connectors, equipment and vehicle reader updates, navigation package integrity correction, and over-capacity equipment-transfer protection.
 
-**Known issue.** Crimson Desert refused transfers into Wardrobe during live
-testing. After a refused equipment transfer, check carried Inventory for the
-item. Wardrobe deposits remain unverified on build 3840.
+## Validation and limitations
 
-[Beta 0.1.21 for build 3840](https://github.com/JayDubb85/Atlas-Releases/releases/tag/Betav0.1.21_1.0.0.3840)
-remains available as the rollback. It has the Live Sync issue fixed in this hotfix.
+The release owner explicitly waived the remaining manual checks. Navigation drawing/lifecycle, repeated Rest, menu-open inventory actions, mount/ship cargo, character switching and active-storm rendering are **unverified on this build**. The final Looter candidate stayed enabled, but its new pickup retest remains unverified. These are not recorded as passed. Development pin cycles, Private Storage transfers, the tool exchange and automated map checks passed. See **RELEASE-NOTES.txt** for details.
 
-Beta18 and later download only Setup through the app; Setup downloads missing
-content packages. Earlier betas may pre-download content as well.
+Wardrobe and a tested wagon deposit were refused by the game; these limitations also occurred on the previous build. Native storage capacity and item rules remain enforced.
 
-Tap Space to place a pin or remove a highlighted nearby pin; hold Space for
-0.5 seconds to change its saved appearance. The existing maps, catalogs,
-quest and faction journals, and game-version warnings are included.
+This beta is unsigned; code signing and antivirus vendor review remain pending. Diagnostic exports remain local until you choose to share them.
 
-The installed companion window now provides **Check for updates** and
-**Export diagnostic logs**. Background logs are bounded and stay local. Export
-a ZIP to share when troubleshooting; saves, inventory and full memory dumps are
-excluded. Nothing uploads automatically. The website's Updates control remains.
-
-Existing updater-equipped betas can find this release through **Updates > Check
-for updates**. Download the update, choose **Install update**, complete Setup and
-reopen Atlas.
-
-This is unsigned beta software. Code signing and antivirus vendor review are
-pending; this release does not claim antivirus clearance. Do not disable protection.
-
-## Support
-
-Report problems using [Issues](https://github.com/JayDubb85/Atlas-Releases/issues).
-Include the Atlas/game version, steps and expected/actual behavior. Review the
-exported diagnostic ZIP before sharing; do not post saves or credentials.
-
-Atlas is an unofficial companion and is not affiliated with Pearl Abyss.
+[Release notes and downloads](https://github.com/JayDubb85/Atlas-Releases/releases/tag/Betav0.1.23_1.0.0.3850) · [Previous beta](https://github.com/JayDubb85/Atlas-Releases/releases/tag/Betav0.1.22_1.0.0.3840) · [User guide](https://dubb.gg/atlas-guide/)
